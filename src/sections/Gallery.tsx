@@ -4,10 +4,10 @@ import { Button } from '@/components/ui/button';
 import { Link } from 'react-router-dom';
 
 const galleryImages = [
-  { src: '/images/Hub.png', alt: 'Our Hub', title: 'Modern Facilities' },
-  { src: '/images/Brainstorming.png', alt: 'Brainstorming', title: 'Creative Sessions' },
-  { src: '/images/Community.png', alt: 'Community', title: 'Global Network' },
-  { src: '/images/Founder.png', alt: 'Founders', title: 'Successful Founders' },
+  { src: '/images/Hub.webp', alt: 'Our Hub', title: 'Modern Facilities' },
+  { src: '/images/Brainstorming.webp', alt: 'Brainstorming', title: 'Creative Sessions' },
+  { src: '/images/Community.webp', alt: 'Community', title: 'Global Network' },
+  { src: '/images/Founder.webp', alt: 'Founders', title: 'Successful Founders' },
 ];
 
 export default function Gallery() {
@@ -46,6 +46,7 @@ export default function Gallery() {
                 <img
                   src={image.src}
                   alt={image.alt}
+                  loading="lazy"
                   className="w-full h-64 sm:h-72 object-cover transform group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy/80 via-navy/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />

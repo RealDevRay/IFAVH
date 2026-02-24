@@ -7,7 +7,7 @@ import { Link } from 'react-router-dom';
 const slides = [
   {
     id: 1,
-    image: '/images/Hub.png',
+    image: '/images/Hub.webp',
     fallback: 'linear-gradient(135deg, #023047 0%, #0a4a6a 50%, #1d3a4a 100%)',
     title: 'Your Innovation Hub',
     subtitle: 'A world-class ecosystem for startups, entrepreneurs, and visionary businesses',
@@ -16,7 +16,7 @@ const slides = [
   },
   {
     id: 2,
-    image: '/images/Brainstorming.png',
+    image: '/images/Brainstorming.webp',
     fallback: 'linear-gradient(135deg, #1d3a4a 0%, #023047 50%, #0a4a6a 100%)',
     title: 'Collaborate & Create',
     subtitle: 'Work alongside brilliant minds in our state-of-the-art collaborative spaces',
@@ -25,7 +25,7 @@ const slides = [
   },
   {
     id: 3,
-    image: '/images/Launch.png',
+    image: '/images/Launch.webp',
     fallback: 'linear-gradient(135deg, #0a4a6a 0%, #1d3a4a 50%, #023047 100%)',
     title: 'Launch Your Vision',
     subtitle: 'From idea to IPO - we provide the resources to make it happen',
@@ -34,7 +34,7 @@ const slides = [
   },
   {
     id: 4,
-    image: '/images/Investors.png',
+    image: '/images/Investors.webp',
     fallback: 'linear-gradient(135deg, #023047 0%, #1d3a4a 50%, #0a4a6a 100%)',
     title: 'Connect with Investors',
     subtitle: 'Access our network of venture capital, angel investors, and funding partners',
@@ -43,7 +43,7 @@ const slides = [
   },
   {
     id: 5,
-    image: '/images/Community.png',
+    image: '/images/Community.webp',
     fallback: 'linear-gradient(135deg, #1d3a4a 0%, #0a4a6a 50%, #023047 100%)',
     title: 'Global Community',
     subtitle: 'Join entrepreneurs from 25+ countries building the future together',

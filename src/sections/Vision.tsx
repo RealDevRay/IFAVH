@@ -18,7 +18,7 @@ export default function Vision() {
               {/* Main Image */}
               <div className="relative rounded-3xl overflow-hidden shadow-xl">
                 <img 
-                  src="/images/Boardroom.png" 
+                  src="/images/Boardroom.webp" 
                   alt="Vision for the future" 
                   className="w-full h-80 sm:h-96 object-cover"
                 />

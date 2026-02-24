@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion';
 
 const mediaImages = [
-  { src: '/images/Launch.png', alt: 'Startup Launch', title: 'Startup Launches' },
-  { src: '/images/Investors.png', alt: 'Investors Meeting', title: 'Investor Connections' },
+  { src: '/images/Launch.webp', alt: 'Startup Launch', title: 'Startup Launches' },
+  { src: '/images/Investors.webp', alt: 'Investors Meeting', title: 'Investor Connections' },
 ];
 
 export default function FeaturedIn() {

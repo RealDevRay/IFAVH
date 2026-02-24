@@ -80,7 +80,7 @@ export default function Mission() {
             <div className="relative bg-white rounded-3xl p-4 shadow-xl overflow-visible">
               {/* Main Image */}
               <img 
-                src="/images/Whiteboard.png" 
+                src="/images/Whiteboard.webp" 
                 alt="Collaboration" 
                 className="w-full h-64 sm:h-80 object-cover rounded-2xl"
               />
